@@ -9,7 +9,7 @@ vim.g.barbar_auto_setup = false
 vim.pack.add {
   'https://github.com/nvim-tree/nvim-web-devicons', -- OPTIONAL: for file icons
   'https://github.com/lewis6991/gitsigns.nvim', -- OPTIONAL: for git status
-  { src = 'https://github.com/romgrk/barbar.nvim', version = vim.version.range '^1.0.0' },
+  'https://github.com/romgrk/barbar.nvim', -- adds top toolbar pane
 }
 
 require('barbar').setup {
